@@ -1,0 +1,23 @@
+.customersContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 8rem 7rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.title{
+    font-family: 'Playfair Display', serif;
+    font-weight: 550;
+    letter-spacing: 1px;
+    color: #2C2F24;
+    font-size: 55px;
+    margin-bottom: 2rem;
+}
+
+.customerList{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}

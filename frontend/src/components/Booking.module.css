@@ -1,0 +1,44 @@
+.wrapper {
+  position: relative;
+}
+
+.bookingContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 4rem 7rem;
+  gap: 1rem;
+  background-color: var(--bg-color);
+  height: 500px;
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #2c2f24;
+  font-size: 95px;
+}
+
+.desc {
+  font-size: 18px;
+  width: 90%;
+  color: #495460;
+  text-align: center;
+  width: 550px;
+  margin-bottom: 4rem;
+}
+
+.map{
+    width: 100%;
+    overflow: hidden;
+    margin-top: -240px;
+}
+
+.formWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: -190px; /* 🔥 adjust this value */
+  position: relative;
+  z-index: 2;
+}

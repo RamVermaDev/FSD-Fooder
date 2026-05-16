@@ -1,0 +1,14 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
+}
+
+:root{
+  --bg-color: #F9F9F7;
+  --secondary-color: #474747;
+  --button-color: #AD343E;
+  --button-back-color: #DBDFD0;
+  --text-color:#2C2F24
+}

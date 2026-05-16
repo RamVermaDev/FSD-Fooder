@@ -1,0 +1,325 @@
+[
+  {
+    "id": 1,
+    "date": "January 3, 2023",
+    "title": "How to prepare a delicious gluten free sushi",
+    "image": "src/data/blogsImages/sushi.png",
+    "images": "/blogsImages/sushi.png",
+    "category": "Recipe",
+    "intro": "Creating the perfect sushi is an art, combining fresh ingredients, techniques, and patience to craft a dish that truly delights the palate.",
+    "points": [
+      "Use fresh rice and proper seasoning for the base.",
+      "Choose quality vegetables, fish, or fillings.",
+      "Roll gently so the sushi stays neat and firm.",
+      "Use a sharp knife for clean cuts.",
+      "Serve immediately for the best taste."
+    ],
+    "secondTitle": "What are the right ingredients to make it delicious?",
+    "secondText": "Use fresh ingredients, balanced seasoning, and simple preparation to keep the flavor clean and rich.",
+    "secondPoints": [
+      "Fresh salmon or tuna adds authentic flavor and texture.",
+      "Japanese rice vinegar helps create perfectly seasoned sushi rice.",
+      "Seaweed sheets should stay crisp and dry before rolling.",
+      "Adding avocado or cucumber gives freshness and balance.",
+      "Soy sauce, wasabi, and pickled ginger enhance the final taste experience."
+    ],
+    "secondImage": "/blogsImages/fries.png"
+  },
+
+  {
+    "id": 2,
+    "date": "January 3, 2023",
+    "title": "Exclusive baking lessons from the pastry king",
+    "image": "src/data/blogsImages/baking.png",
+    "images": "/blogsImages/baking.png",
+    "category": "Baking",
+    "intro": "Professional baking requires precision, patience, and understanding of ingredients and temperatures.",
+    "points": [
+      "Measure every ingredient accurately.",
+      "Use room-temperature ingredients.",
+      "Preheat the oven properly.",
+      "Avoid overmixing the batter.",
+      "Cool baked goods before decorating."
+    ],
+    "secondTitle": "Why is baking all about precision?",
+    "secondText": "Even small changes in timing or temperature can completely affect the final dessert.",
+    "secondPoints": [
+      "Exact measurements improve consistency.",
+      "Fresh ingredients improve flavor.",
+      "Good butter changes texture.",
+      "Correct baking time keeps cakes moist.",
+      "Cooling prevents decorations from melting."
+    ],
+    "secondImage": "/blogsImages/desserts.png"
+  },
+
+  {
+    "id": 3,
+    "date": "January 3, 2023",
+    "title": "How to prepare the perfect fries in an air fryer",
+    "image": "src/data/blogsImages/fries.png",
+    "images": "/blogsImages/fries.png",
+    "category": "Recipe",
+    "intro": "Air fryer fries are healthier, crispier, and easy to make at home.",
+    "points": [
+      "Cut potatoes evenly.",
+      "Soak potatoes before cooking.",
+      "Dry them completely.",
+      "Use minimal oil.",
+      "Shake basket during cooking."
+    ],
+    "secondTitle": "How can you make fries extra crispy?",
+    "secondText": "Removing excess starch and moisture helps fries become perfectly crispy.",
+    "secondPoints": [
+      "Cornstarch improves crispiness.",
+      "Thin slices cook faster.",
+      "Avoid overcrowding the fryer.",
+      "Season immediately after cooking.",
+      "Serve hot for best taste."
+    ],
+    "secondImage": "/blogsImages/pizza.png"
+  },
+
+  {
+    "id": 4,
+    "date": "January 3, 2023",
+    "title": "How to prepare delicious chicken tenders",
+    "image": "src/data/blogsImages/chicken-tenders.png",
+    "images": "/blogsImages/chicken-tenders.png",
+    "category": "Recipe",
+    "intro": "Chicken tenders become crispy and juicy when prepared with proper marination.",
+    "points": [
+      "Marinate chicken overnight.",
+      "Use seasoned flour coating.",
+      "Double coat for extra crunch.",
+      "Fry at medium temperature.",
+      "Drain excess oil properly."
+    ],
+    "secondTitle": "What gives tenders maximum flavor?",
+    "secondText": "Spices and buttermilk marination deeply improve taste and texture.",
+    "secondPoints": [
+      "Paprika adds smokiness.",
+      "Garlic powder boosts flavor.",
+      "Buttermilk softens meat.",
+      "Breadcrumbs improve crunch.",
+      "Fresh oil gives better frying."
+    ],
+    "secondImage": "/blogsImages/burger.png"
+  },
+
+  {
+    "id": 5,
+    "date": "January 3, 2023",
+    "title": "5 great cooking gadgets you can buy to save time",
+    "image": "src/data/blogsImages/gadgets1.png",
+    "images": "/blogsImages/gadgets1.png",
+    "category": "Gadgets",
+    "intro": "Kitchen gadgets improve speed, precision, and convenience during cooking.",
+    "points": [
+      "Air fryers reduce oil usage.",
+      "Food processors save chopping time.",
+      "Rice cookers automate cooking.",
+      "Electric kettles heat water quickly.",
+      "Smart ovens improve precision."
+    ],
+    "secondTitle": "Which gadget is most useful daily?",
+    "secondText": "The most useful kitchen tool depends on personal cooking habits.",
+    "secondPoints": [
+      "Blenders simplify smoothies.",
+      "Coffee makers save mornings.",
+      "Dishwashers reduce cleaning.",
+      "Digital scales improve baking.",
+      "Pressure cookers speed up meals."
+    ],
+    "secondImage": "/blogsImages/gadgets2.png"
+  },
+
+  {
+    "id": 6,
+    "date": "January 3, 2023",
+    "title": "The secret tips & tricks to prepare a perfect burger",
+    "image": "src/data/blogsImages/burger.png",
+    "images": "/blogsImages/burger.png",
+    "category": "Tips",
+    "intro": "A perfect burger balances juicy meat, fresh toppings, and soft buns.",
+    "points": [
+      "Use high-quality beef.",
+      "Season patties simply.",
+      "Cook on high heat.",
+      "Toast burger buns lightly.",
+      "Let patties rest before serving."
+    ],
+    "secondTitle": "How do restaurants make burgers juicy?",
+    "secondText": "Proper fat content and high heat cooking help preserve juices.",
+    "secondPoints": [
+      "Use 20% fat beef.",
+      "Avoid pressing patties.",
+      "Fresh lettuce adds crunch.",
+      "Cheese melts better on hot patties.",
+      "Special sauces improve flavor."
+    ],
+    "secondImage": "/blogsImages/chicken-tenders.png"
+  },
+
+  {
+    "id": 7,
+    "date": "January 3, 2023",
+    "title": "7 delicious cheesecake recipes you can prepare",
+    "image": "src/data/blogsImages/cheesecake.png",
+    "images": "/blogsImages/cheesecake.png",
+    "category": "Dessert",
+    "intro": "Cheesecake is creamy, rich, and perfect for every dessert lover.",
+    "points": [
+      "Use full-fat cream cheese.",
+      "Bake slowly at low heat.",
+      "Cool gradually after baking.",
+      "Use fresh fruit toppings.",
+      "Chill before serving."
+    ],
+    "secondTitle": "What makes cheesecake smooth?",
+    "secondText": "Proper mixing and slow baking create the perfect creamy texture.",
+    "secondPoints": [
+      "Room-temperature ingredients mix better.",
+      "Avoid overbaking the cheesecake.",
+      "Water baths reduce cracking.",
+      "Fresh berries improve presentation.",
+      "Vanilla enhances sweetness."
+    ],
+    "secondImage": "/blogsImages/desserts.png"
+  },
+
+  {
+    "id": 8,
+    "date": "January 3, 2023",
+    "title": "5 great pizza restaurants you should visit this city",
+    "image": "src/data/blogsImages/pizza.png",
+    "images": "/blogsImages/pizza.png",
+    "category": "Restaurant",
+    "intro": "Pizza restaurants combine fresh ingredients and wood-fired techniques for unforgettable flavors.",
+    "points": [
+      "Thin crust gives authentic texture.",
+      "Fresh mozzarella improves taste.",
+      "Wood-fired ovens add smokiness.",
+      "Tomato sauce should stay balanced.",
+      "Fresh basil enhances aroma."
+    ],
+    "secondTitle": "What makes restaurant pizza special?",
+    "secondText": "Fresh dough and high-temperature ovens create restaurant-style pizza quality.",
+    "secondPoints": [
+      "Long-fermented dough improves flavor.",
+      "Fresh cheese melts evenly.",
+      "Olive oil adds richness.",
+      "Stone ovens improve crispiness.",
+      "Fresh toppings balance flavor."
+    ],
+    "secondImage": "/blogsImages/burger.png"
+  },
+
+  {
+    "id": 9,
+    "date": "January 3, 2023",
+    "title": "5 great cooking gadgets you can buy to save time",
+    "image": "src/data/blogsImages/gadgets2.png",
+    "images": "/blogsImages/gadgets2.png",
+    "category": "Gadgets",
+    "intro": "Modern smart gadgets simplify kitchen work and save valuable time.",
+    "points": [
+      "Automatic mixers improve baking.",
+      "Smart ovens cook evenly.",
+      "Portable blenders are convenient.",
+      "Food choppers reduce prep time.",
+      "Air fryers cook healthier meals."
+    ],
+    "secondTitle": "Are smart kitchen gadgets worth buying?",
+    "secondText": "Smart gadgets increase efficiency and reduce manual effort in cooking.",
+    "secondPoints": [
+      "Timers improve accuracy.",
+      "Preset modes simplify cooking.",
+      "Compact gadgets save space.",
+      "Easy cleaning reduces effort.",
+      "Energy-efficient tools save electricity."
+    ],
+    "secondImage": "/blogsImages/gadgets1.png"
+  },
+
+  {
+    "id": 10,
+    "date": "January 3, 2023",
+    "title": "How to prepare a delicious gluten free sushi",
+    "image": "src/data/blogsImages/wrap.png",
+    "images": "/blogsImages/wrap.png",
+    "category": "Recipe",
+    "intro": "Healthy wraps are easy to prepare and perfect for quick meals.",
+    "points": [
+      "Use fresh vegetables.",
+      "Choose soft tortillas.",
+      "Add balanced sauces.",
+      "Include protein for nutrition.",
+      "Wrap tightly before serving."
+    ],
+    "secondTitle": "How can wraps stay fresh longer?",
+    "secondText": "Fresh ingredients and tight wrapping preserve flavor and texture.",
+    "secondPoints": [
+      "Lettuce adds crunch.",
+      "Chicken improves protein value.",
+      "Cheese enhances creaminess.",
+      "Sauces should stay balanced.",
+      "Serve immediately after wrapping."
+    ],
+    "secondImage": "/blogsImages/sushi.png"
+  },
+
+  {
+    "id": 11,
+    "date": "January 3, 2023",
+    "title": "Top 20 simple and quick desserts for kids",
+    "image": "src/data/blogsImages/noodles.png",
+    "images": "/blogsImages/noodles.png",
+    "category": "Dessert",
+    "intro": "Kids love colorful, sweet, and easy-to-eat desserts made with simple ingredients.",
+    "points": [
+      "Use fresh fruits for decoration.",
+      "Keep desserts colorful.",
+      "Avoid excessive sugar.",
+      "Prepare bite-sized portions.",
+      "Use soft textures kids enjoy."
+    ],
+    "secondTitle": "What desserts are easiest for children?",
+    "secondText": "Simple recipes with fewer ingredients are easiest and most enjoyable for kids.",
+    "secondPoints": [
+      "Cupcakes are easy to decorate.",
+      "Chocolate mousse is soft and creamy.",
+      "Fruit custards are refreshing.",
+      "Cookies are fun to shape.",
+      "Ice cream always remains popular."
+    ],
+    "secondImage": "/blogsImages/cheesecake.png"
+  },
+
+  {
+    "id": 12,
+    "date": "January 3, 2023",
+    "title": "Top 20 simple and quick desserts for kids",
+    "image": "src/data/blogsImages/desserts.png",
+    "images": "/blogsImages/desserts.png",
+    "category": "Dessert",
+    "intro": "Easy homemade desserts bring joy to family gatherings and celebrations.",
+    "points": [
+      "Use fresh cream for softness.",
+      "Chocolate improves richness.",
+      "Decorate with fruits and nuts.",
+      "Serve chilled desserts cold.",
+      "Experiment with different flavors."
+    ],
+    "secondTitle": "Why are homemade desserts special?",
+    "secondText": "Homemade desserts feel fresh, personal, and customizable for every occasion.",
+    "secondPoints": [
+      "Fresh ingredients improve quality.",
+      "Homemade sweets are healthier.",
+      "Decorating becomes more creative.",
+      "Kids enjoy helping in preparation.",
+      "Desserts create memorable experiences."
+    ],
+    "secondImage": "/blogsImages/cheesecake.png"
+  }
+]

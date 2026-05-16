@@ -1,0 +1,61 @@
+.contactUs{
+    position: relative;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+    background-color: var(--bg-color);
+    height: 600px;
+}
+
+.heading{
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #2C2F24;
+    font-size: 95px;
+}
+
+.desc{
+    font-size: 18px;
+    width: 550px;
+    text-align: center;
+    line-height: 1.4;
+    color: #495460;
+}
+
+.contact{
+    width: 100%;
+    position: absolute;
+    margin-top: -300px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contactDetail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 400px;
+    padding-bottom: 4rem;
+}
+
+.box1{
+    width: 200px;
+}
+
+.box2{
+    width: 200px;
+}
+
+.box3{
+    width: 200px;
+}
+
+.head{
+    padding-bottom: 1rem;
+}

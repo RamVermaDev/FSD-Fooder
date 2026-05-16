@@ -1,0 +1,52 @@
+.articlesContainer{
+    display: flex;
+    flex-direction: column;
+    padding: 6rem 7rem;
+    gap: 3rem;
+    background-color: var(--bg-color);
+}
+
+.headingContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heading{
+    font-family: 'Playfair Display', serif;
+    font-weight: 550;
+    letter-spacing: 1px;
+    color: #2C2F24;
+    font-size: 55px;
+    margin-bottom: 2rem;
+}
+
+.button{
+    color: white;
+    background-color: var(--button-color);   
+}
+
+.button:hover{
+    background-color: var(--bg-color);
+    color: black;
+    transform: translateY(-2px);
+}
+
+.articleBox {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr; /* 👈 big + small */
+    gap: 2rem;
+    
+}
+
+.smallArticle {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+}
+
+.verySmallArticle{
+    margin-bottom: 2rem;
+    gap: 1rem;
+}

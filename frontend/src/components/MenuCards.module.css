@@ -1,0 +1,42 @@
+.menuConatainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 7rem;
+}
+
+.title{
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #2C2F24;
+    font-size: 95px;
+    line-height: 4rem;
+}
+
+.desc{
+    text-align: center;
+    width: 550px;
+    font-size: 18px;
+    color: #495460;
+}
+
+.btnContainer{
+    display: flex;
+    gap: 3rem;
+    padding-bottom: 4rem;
+    padding-top: 2rem;
+}
+
+.dishItems{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 2rem;
+}
+
+.btn{
+    background-color: var(--button-color);
+    color: white;
+}

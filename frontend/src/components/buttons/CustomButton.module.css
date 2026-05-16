@@ -1,0 +1,22 @@
+.btn{
+    padding: 1rem 1.5rem;
+    color: black;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    border: 2px solid var(--button-color);
+    letter-spacing: 1px; 
+    background-color: transparent;  
+    
+    transition: 
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.btn:hover{
+    background-color: var(--button-color);
+    color: var(--button-back-color);
+    transform: translateY(-2px);
+}

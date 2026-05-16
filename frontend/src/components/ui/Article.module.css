@@ -1,0 +1,57 @@
+.link{
+  text-decoration: none;
+  color: inherit;
+}
+
+.articleContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 750px;
+  min-width: 200px;
+  gap: 2rem;
+  background-color: white;
+  padding-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.articleContainer:hover {
+    transform: scale(1.01);
+}
+
+.articleImage {
+  display: block;
+  width: 100%;
+}
+
+.articleDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 1.5rem;
+}
+
+.description {
+  width: 90%;
+}
+.date {
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #ad343e;
+}
+
+.subTitle {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 550;
+  line-height: 1.4;
+  color: #2c2f24;
+  font-size: 18px;
+}
+
+.description {
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #555;
+}

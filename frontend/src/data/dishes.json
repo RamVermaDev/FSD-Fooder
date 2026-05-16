@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Fried Eggs",
+    "price": 9.99,
+    "category": "breakfast",
+    "image": "src/data/images/egg.png",
+    "description": "Made with eggs, lettuce, salt, oil and other ingredients."
+  },
+  {
+    "id": 2,
+    "name": "Classic Waffles",
+    "price": 12.99,
+    "category": "breakfast",
+    "image": "src/data/images/waffle.png",
+    "description": "Crispy waffles served with berries and syrup."
+  },
+  {
+    "id": 3,
+    "name": "Cheese Burger",
+    "price": 12.55,
+    "category": "main",
+    "image": "src/data/images/burger.png",
+    "description": "Juicy beef burger with cheese and fresh veggies."
+  },
+  {
+    "id": 4,
+    "name": "Hawaiian Pizza",
+    "price": 15.99,
+    "category": "main",
+    "image": "src/data/images/pizza.png",
+    "description": "Pizza topped with pineapple and cheese."
+  },
+  {
+    "id": 5,
+    "name": "Mint Lemonade",
+    "price": 5.89,
+    "category": "drinks",
+    "image": "src/data/images/lemonade.png",
+    "description": "Refreshing mint and lemon drink."
+  },
+  {
+    "id": 6,
+    "name": "Martinez Cocktail",
+    "price": 7.25,
+    "category": "drinks",
+    "image": "src/data/images/cocktail.png",
+    "description": "Classic cocktail with a citrus twist."
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Ice Cream",
+    "price": 18.05,
+    "category": "desserts",
+    "image": "src/data/images/ice-cream.png",
+    "description": "Rich and creamy chocolate ice cream."
+  },
+  {
+    "id": 8,
+    "name": "Butterscotch Cake",
+    "price": 20.99,
+    "category": "desserts",
+    "image": "src/data/images/cake.png",
+    "description": "Soft cake layered with butterscotch cream."
+  }
+]
